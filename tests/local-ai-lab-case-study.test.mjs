@@ -7,7 +7,7 @@ const sourceRepository = "https://github.com/erik-fryscok/local-ai-lab";
 const projectDescription =
   "An experimental learning and evaluation environment for local and open-weight models, exploring routing, model lifecycle, compatibility, benchmarks, and the boundary between useful local work and tasks that still require frontier cloud models.";
 const projectsIntroduction =
-  "Selected projects showing how I build, test, and reason about AI developer systems. Local AI Lab is an experimental learning environment; Agent Skills is the more directly reusable developer workflow project.";
+  "A selection of projects across AI developer systems, software engineering, and game development. Each one reflects how I approach building, testing, and learning from work at different stages.";
 const prohibitedClaimPatterns = [
   /\b(?:is|appears|offers|provides|serves as)\s+(?!not\b)(?:(?:an?\s+)?production(?:-ready)?(?:\s+(?:solution|architecture|infrastructure|system))?|ready\s+for\s+production)\b/i,
   /\b(?:(?:can\s+)?replaces?|(?:is|serves as)\s+(?!not\b)(?:a\s+)?replacement for)\s+(?:flagship\s+)?frontier(?:\s+cloud)?\s+models\b/i,
