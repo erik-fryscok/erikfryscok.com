@@ -14,6 +14,7 @@ The site may deploy continuously. This changelog records meaningful product rele
 
 ### Added
 
+- Emberwake project card and case study covering its first playable prototype (issue #48).
 - Experimental AI Systems Lab case study covering model routing, lifecycle, compatibility testing, evaluation, capability limits, and cloud-model escalation.
 - Agent Skills leading project card, evidence-first case study, and CLI guidance for the `github-public-readiness` skill (issue #40).
 - Flagship case study for erikfryscok.com, covering its static-site architecture, delivery workflow, custom domain, and domain email setup (issue #36).

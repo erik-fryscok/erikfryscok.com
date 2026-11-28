@@ -59,8 +59,16 @@ const pages = [
     file: "dist/projects/index.html",
     title: "Projects — Erik Fryscok",
     description:
-      "Selected AI and software engineering projects from Erik Fryscok, including the experimental AI Systems Lab, Agent Skills, and evidence-based developer tooling.",
+      "Selected AI, software engineering, and game development projects from Erik Fryscok.",
     pageType: "website",
+  },
+  {
+    path: "/projects/emberwake",
+    file: "dist/projects/emberwake/index.html",
+    title: "Emberwake — Project Case Study",
+    heading: "Emberwake",
+    description: "An early Unreal Engine prototype for Emberwake, a planetary survival and exploration game.",
+    pageType: "article",
   },
   {
     path: "/projects/personal-website",
