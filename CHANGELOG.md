@@ -14,6 +14,7 @@ The site may deploy continuously. This changelog records meaningful product rele
 
 ### Added
 
+- Emberwake project card and case study covering its first playable prototype (issue #48).
 - Experimental AI Systems Lab case study covering model routing, lifecycle, compatibility testing, evaluation, capability limits, and cloud-model escalation.
 - Agent Skills leading project card, evidence-first case study, and CLI guidance for the `github-public-readiness` skill (issue #40).
 - Flagship case study for erikfryscok.com, covering its static-site architecture, delivery workflow, custom domain, and domain email setup (issue #36).
@@ -36,6 +37,7 @@ The site may deploy continuously. This changelog records meaningful product rele
 
 ### Changed
 
+- Refined website copy for a clearer, more conversational personal voice (issue #46).
 - Renamed Local AI Lab to AI Systems Lab across Home, Writing, Projects, and current positioning; broadened its stated scope to include local and cloud-hosted providers while preserving its experimental, non-production boundaries (ERI-19).
 - Repositioned the website around hands-on AI systems for software development.
 - Replaced generic Home links with AI Systems Lab, Agent Skills, and Codex proof points.

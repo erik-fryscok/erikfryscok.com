@@ -7,12 +7,12 @@ const headline = "Building practical AI systems for software development.";
 const supportingCopy =
   "I’m a software development team lead and hands-on engineer working with coding agents, local and cloud-hosted models, developer tooling, evaluations, cloud infrastructure, and the systems that help engineering teams ship better software.";
 const introduction =
-  "I build and evaluate the systems around AI-assisted software development: agent workflows, developer tooling, model experiments, and the guardrails that make them useful in real teams. My leadership experience shapes the work—clear evidence, honest capability boundaries, maintainable systems, and better engineering outcomes over novelty.";
+  "I build and evaluate the systems around AI-assisted software development: agent workflows, developer tooling, model experiments, and the guardrails that make them useful in real teams. My leadership experience shapes how I approach this work: I look for clear evidence, understand where a tool falls short, and consider whether a team can maintain it.";
 const collaborationCopy =
   "I’m interested in hands-on AI/software engineering roles, engineering leadership opportunities, and collaborations around agents, evaluations, model selection, and developer tooling.";
 const proofDescriptions = [
   "An experimental learning and evaluation environment for AI model systems, exploring local llama.cpp and cloud-hosted OpenAI-compatible providers, routing, compatibility, benchmarks, and capability boundaries.",
-  "Reusable, evidence-backed workflows that turn practical engineering judgment into dependable instructions for AI coding agents.",
+  "Reusable workflows that help AI coding agents apply practical engineering guidance consistently.",
   "What customizing coding agents, building evaluations, weighing usage costs, and testing workflow continuity taught me.",
 ];
 
@@ -48,7 +48,7 @@ test("Writing describes model-system work across local and cloud environments", 
 
   assert.ok(
     visibleText.includes(
-      "I write about AI-assisted software engineering, evaluations and reliability, local and cloud model systems, developer tooling, and the leadership practices that help teams adopt AI with appropriate judgment.",
+      "I write about AI-assisted software engineering, evaluations and reliability, local and cloud model systems, developer tooling, and how teams can adopt AI thoughtfully.",
     ),
   );
   assert.doesNotMatch(html, /local and open-weight model experiments/i);

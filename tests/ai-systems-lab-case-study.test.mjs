@@ -7,7 +7,7 @@ const sourceRepository = "https://github.com/erik-fryscok/ai-systems-lab";
 const projectDescription =
   "An experimental learning and evaluation environment for AI model systems, exploring provider-neutral routing, model lifecycle, compatibility, benchmarks, and local llama.cpp and cloud-hosted OpenAI-compatible capability boundaries.";
 const projectsIntroduction =
-  "Selected projects showing how I build, test, and reason about AI developer systems. AI Systems Lab is an experimental learning environment; Agent Skills is the more directly reusable developer workflow project.";
+  "A selection of projects across AI developer systems, software engineering, and game development. Each one reflects how I approach building, testing, and learning from work at different stages.";
 const prohibitedClaimPatterns = [
   /\b(?:is|appears|offers|provides|serves as)\s+(?!not\b)(?:(?:an?\s+)?production(?:-ready)?(?:\s+(?:solution|architecture|infrastructure|system))?|ready\s+for\s+production)\b/i,
   /\b(?:(?:can\s+)?replaces?|(?:is|serves as)\s+(?!not\b)(?:a\s+)?replacement for)\s+(?:flagship\s+)?frontier(?:\s+cloud)?\s+models\b/i,
@@ -87,7 +87,7 @@ test("AI Systems Lab documents compatibility, layered evaluation, and bounded us
   assert.match(html, new RegExp(`href="${sourceRepository}"`));
   for (const evidence of [
     "local llama.cpp remains a first-class backend",
-    "cloud-hosted OpenAI-compatible providers participate in the same chat and evaluation paths",
+    "cloud-hosted OpenAI-compatible providers use the same chat and evaluation paths",
     "provider-neutral request path",
     "provider-specific request construction",
     "credentials are opt-in environment variables",
