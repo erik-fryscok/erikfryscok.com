@@ -36,6 +36,8 @@ The site may deploy continuously. This changelog records meaningful product rele
 
 ### Changed
 
+- Refined website copy for a clearer, more conversational personal voice (issue #46).
+
 - Repositioned the website around hands-on AI systems for software development.
 - Replaced generic Home links with Local AI Lab, Agent Skills, and Codex proof points.
 - Clarified that Local AI Lab is a learning and evaluation environment rather than a production solution or frontier-model replacement.

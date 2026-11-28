@@ -7,12 +7,12 @@ const headline = "Building practical AI systems for software development.";
 const supportingCopy =
   "I’m a software development team lead and hands-on engineer working with coding agents, local and open-weight models, developer tooling, evaluations, cloud infrastructure, and the systems that help engineering teams ship better software.";
 const introduction =
-  "I build and evaluate the systems around AI-assisted software development: agent workflows, developer tooling, model experiments, and the guardrails that make them useful in real teams. My leadership experience shapes the work—clear evidence, honest capability boundaries, maintainable systems, and better engineering outcomes over novelty.";
+  "I build and evaluate the systems around AI-assisted software development: agent workflows, developer tooling, model experiments, and the guardrails that make them useful in real teams. My leadership experience shapes how I approach this work: I look for clear evidence, understand where a tool falls short, and consider whether a team can maintain it.";
 const collaborationCopy =
   "I’m interested in hands-on AI/software engineering roles, engineering leadership opportunities, and collaborations around agents, evaluations, model selection, and developer tooling.";
 const proofDescriptions = [
   "A learning and evaluation environment for local and open-weight models, exploring routing, compatibility, benchmarks, and when frontier cloud models remain the better choice.",
-  "Reusable, evidence-backed workflows that turn practical engineering judgment into dependable instructions for AI coding agents.",
+  "Reusable workflows that help AI coding agents apply practical engineering guidance consistently.",
   "What customizing coding agents, building evaluations, weighing usage costs, and testing workflow continuity taught me.",
 ];
 
