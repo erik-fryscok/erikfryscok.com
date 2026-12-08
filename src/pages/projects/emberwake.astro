@@ -12,42 +12,51 @@ import BaseLayout from "../../components/BaseLayout.astro";
       <p class="text-sm font-semibold uppercase tracking-wide text-blue-700 mb-3">Early prototype</p>
       <h1 class="text-3xl font-bold mb-4">Emberwake</h1>
       <p class="text-lg text-gray-700 max-w-2xl">
-        A planetary survival and exploration game, beginning with a small playable slice built in Unreal Engine.
+        A planetary survival and exploration game about gathering, building, and finding a way to the next world.
       </p>
     </header>
 
     <section class="mb-10">
       <h2 class="text-2xl font-semibold mb-3">The idea</h2>
       <p class="text-gray-700 leading-relaxed">
-        Emberwake is intended to connect gathering, crafting, spacecraft design, and exploration. The longer-term goal is for players to gather materials on one world, build a spacecraft, and travel to another. The first playable focuses on the beginning of that journey.
+        Emberwake connects exploration, crafting, spacecraft construction, and flight. The idea is to gather what you need on one world, build a spacecraft, and pilot it to another. I’m building it in Unreal Engine, starting with a prototype that lets me test that journey in smaller pieces.
       </p>
     </section>
 
     <section class="mb-10">
-      <h2 class="text-2xl font-semibold mb-3">The first playable</h2>
+      <h2 class="text-2xl font-semibold mb-3">Exploring the starting planet</h2>
+      <p class="text-gray-700 leading-relaxed mb-4">
+        The first playable was a small gathering loop around a launch site. Since then, it has grown into a procedural planet with alien regions, mountains, water, and several places to find each rocket material. Players gather resources, craft tools, deal with hostile creatures and environmental hazards, and bring materials back to the launchpad.
+      </p>
       <p class="text-gray-700 leading-relaxed">
-        The player begins at an overgrown launch site, gathers three types of material, and deposits them at a terminal. A HUD tracks progress, and delivering everything unlocks an interaction with a prebuilt rocket. The prototype ends at that completion state; rocket flight and spacecraft assembly are future work.
+        A time anchor records inventory, tools, deliveries, and changes to the world. Returning to it after a setback restores that saved state. I want exploration to feel calm and curious, with occasional danger and a reason to pay attention to the landscape.
       </p>
     </section>
 
     <section class="mb-10">
-      <h2 class="text-2xl font-semibold mb-3">Building a smaller first step</h2>
+      <h2 class="text-2xl font-semibold mb-3">From workshop to spaceflight</h2>
+      <p class="text-gray-700 leading-relaxed mb-4">
+        The prototype now connects scavenging to a workshop where players make rocket parts and assemble them at the launchpad. Players can also build a basic shelter. Once aboard the rocket, they can launch, fly a guided transfer, orbit a second planet, and choose when to begin landing.
+      </p>
       <p class="text-gray-700 leading-relaxed">
-        The original milestone included building and flying a rocket. I narrowed it to an on-foot gathering loop to make the first step manageable and test whether the goal was clear. The prototype uses Unreal Engine’s third-person template, native C++ actors, and a level generated at runtime. Simple shapes and coloured placeholders stand in for the intended alien overgrowth while the gameplay takes shape.
+        This is still an early foundation. Shelter placement needs refinement, and the guided flight has more live-client and restart testing ahead. A fuller optional Moon expedition, including its rewards and refuelling, remains planned work.
       </p>
     </section>
 
     <section class="mb-10">
-      <h2 class="text-2xl font-semibold mb-3">What I’ve learned so far</h2>
+      <h2 class="text-2xl font-semibold mb-3">Building and testing in steps</h2>
+      <p class="text-gray-700 leading-relaxed mb-4">
+        I originally narrowed the first milestone to an on-foot gathering loop so I could test whether the goal was clear before adding flight. Playtesting showed that the basic sequence worked, and later exploration playtests helped shape the planet, traversal, and scenery.
+      </p>
       <p class="text-gray-700 leading-relaxed">
-        The editor build succeeded and an automated launch progression test passed. In one Play in Editor run, the player identified the goal and terminal, collected and deposited the materials, and reached the rocket’s completion state. That establishes a working sequence for that run; it doesn’t yet tell me whether exploration stays enjoyable over repeated play.
+        The workshop and flight milestone passed its Unreal editor build and targeted flight, workshop, and anchor tests. An automated pilot completed the journey, and a playtest ended with two successful landings after an unsuccessful first attempt. There’s still plenty to learn about how the systems feel together over longer sessions.
       </p>
     </section>
 
     <section>
-      <h2 class="text-2xl font-semibold mb-3">What comes next</h2>
+      <h2 class="text-2xl font-semibold mb-3">Follow the development</h2>
       <p class="text-gray-700 leading-relaxed">
-        The next step is to give resource areas clearer routes and landmarks, develop the overgrown setting, and playtest navigation and gathering. Environmental danger, deeper survival systems, spacecraft construction, and flight remain longer-term work.
+        I’m sharing videos as Emberwake develops. You can watch the <a href="https://youtube.com/playlist?list=PLWeXDpTGiUy4" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-800 hover:underline">Emberwake playlist on YouTube</a> to see the project take shape.
       </p>
     </section>
   </article>
