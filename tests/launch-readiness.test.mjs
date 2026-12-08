@@ -27,7 +27,7 @@ const pages = [
     file: "dist/now/index.html",
     title: "Now — Erik Fryscok",
     description:
-      "What Erik Fryscok is focused on now: AI developer systems, AI Systems Lab, agent workflows, guitar, and local cycling.",
+      "What Erik Fryscok is focused on now: AI developer systems, Emberwake, guitar, and local cycling.",
     pageType: "website",
   },
   {
