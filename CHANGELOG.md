@@ -37,6 +37,8 @@ The site may deploy continuously. This changelog records meaningful product rele
 
 ### Changed
 
+- Updated the Emberwake case study and project card with procedural exploration, construction, and guided spaceflight; added links to the Emberwake video playlist and YouTube channel (issue #48).
+
 - Refined website copy for a clearer, more conversational personal voice (issue #46).
 - Renamed Local AI Lab to AI Systems Lab across Home, Writing, Projects, and current positioning; broadened its stated scope to include local and cloud-hosted providers while preserving its experimental, non-production boundaries (ERI-19).
 - Repositioned the website around hands-on AI systems for software development.
