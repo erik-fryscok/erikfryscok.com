@@ -38,6 +38,7 @@ The site may deploy continuously. This changelog records meaningful product rele
 
 ### Changed
 
+- Updated the Now page with current Emberwake development work.
 - Updated the Emberwake case study and project card with procedural exploration, construction, and guided spaceflight; added links to the Emberwake video playlist and YouTube channel (issue #48).
 
 - Refined website copy for a clearer, more conversational personal voice (issue #46).
